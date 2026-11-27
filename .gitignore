@@ -1,0 +1,163 @@
+
+# ==================================================
+# DoTrack - Flutter Project .gitignore
+# ROOT DIRECTORY
+# ==================================================
+
+# ==========================================
+# Miscellaneous
+# ==========================================
+
+*.class
+*.log
+*.pyc
+*.swp
+*.tmp
+*.bak
+
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+.atom/
+.build/
+.buildlog/
+.history/
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# ==========================================
+# IDE - IntelliJ / Android Studio
+# ==========================================
+
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# ==========================================
+# VS Code
+# ==========================================
+
+# Uncomment to ignore VS Code settings
+# .vscode/
+
+# ==========================================
+# Flutter / Dart / Pub
+# ==========================================
+
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+
+build/
+**/build/
+coverage/
+
+**/doc/api/
+**/ios/Flutter/.last_build_id
+
+# Symbolication
+app.*.symbols
+
+# Obfuscation
+app.*.map.json
+
+# ==========================================
+# Android Build Artifacts
+# ==========================================
+
+.gradle/
+**/.gradle/
+android/local.properties
+
+android/app/debug/
+android/app/profile/
+android/app/release/
+
+# ==========================================
+# ANDROID RELEASE SIGNING - PRIVATE
+# ==========================================
+
+*.jks
+*.keystore
+key.properties
+**/key.properties
+
+# ==========================================
+# ENVIRONMENT VARIABLES - PRIVATE
+# ==========================================
+
+.env
+.env.*
+!.env.example
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Private credentials
+credentials.json
+secrets.json
+**/credentials/
+**/secrets/
+
+# ==========================================
+# FIREBASE ADMIN PRIVATE CREDENTIALS
+# ==========================================
+
+*-firebase-adminsdk-*.json
+*serviceAccount*.json
+*service-account*.json
+
+**/*firebase-adminsdk*.json
+**/*service-account*.json
+
+/private/dotrack-5e911-0914ed5873b9.json
+**/dotrack-5e911-firebase-adminsdk-*.json
+**/dotrack-5e911-*.json
+
+# Allow safe example configuration files
+!notification_sender/service-account.example.json
+
+# ==========================================
+# FIREBASE LOCAL FILES
+# ==========================================
+
+.firebase/
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+
+# ==========================================
+# NOTIFICATION SENDER - PRIVATE FILES
+# ==========================================
+
+notification_sender/private/
+notification_sender/.env
+
+# ==========================================
+# NODE.JS BACKEND
+# ==========================================
+
+node_modules/
+**/node_modules/
+
+dotrack-reminder-backend/node_modules/
+dotrack-reminder-backend/coverage/
+dotrack-reminder-backend/.env
+dotrack-reminder-backend/.env.*
+
+# ==========================================
+# NODE.JS LOGS
+# ==========================================
+
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*

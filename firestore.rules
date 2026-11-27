@@ -1,0 +1,130 @@
+
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Check whether the signed-in user owns the requested data.
+    function isOwner(userId) {
+      return request.auth != null
+        && request.auth.uid == userId;
+    }
+
+    // Validate optional task fields.
+    function validOptionalTaskFields(data) {
+      return
+        (
+          !data.keys().hasAny(['description'])
+          || (
+            data.description is string
+            && data.description.size() <= 5000
+          )
+        )
+        && (
+          !data.keys().hasAny(['createdAt'])
+          || data.createdAt is timestamp
+        )
+        && (
+          !data.keys().hasAny(['updatedAt'])
+          || data.updatedAt is timestamp
+        )
+        && (
+          !data.keys().hasAny(['dueAt'])
+          || data.dueAt == null
+          || data.dueAt is timestamp
+        )
+        && (
+          !data.keys().hasAny(['reminderSent'])
+          || data.reminderSent is bool
+        )
+        && (
+          !data.keys().hasAny(['category'])
+          || data.category == null
+          || (
+            data.category is string
+            && data.category.size() <= 50
+          )
+        )
+        && (
+          !data.keys().hasAny(['priority'])
+          || (
+            data.priority is int
+            && data.priority >= 0
+            && data.priority <= 3
+          )
+        );
+    }
+
+    // Validate complete task documents.
+    function validateTask(data) {
+      return
+        data.keys().hasAll([
+          'title',
+          'completed'
+        ])
+        && data.keys().hasOnly([
+          'title',
+          'description',
+          'completed',
+          'createdAt',
+          'updatedAt',
+          'dueAt',
+          'reminderSent',
+          'category',
+          'priority'
+        ])
+        && data.title is string
+        && data.title.size() > 0
+        && data.title.size() <= 200
+        && data.completed is bool
+        && validOptionalTaskFields(data);
+    }
+
+    // Validate Firebase Installation ID documents.
+    function validateInstallation(data, installationId) {
+      return
+        data.keys().hasAll([
+          'installationId',
+          'platform',
+          'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'installationId',
+          'platform',
+          'updatedAt'
+        ])
+        && data.installationId is string
+        && data.installationId == installationId
+        && data.platform is string
+        && data.platform.size() > 0
+        && data.platform.size() <= 30
+        && data.updatedAt is timestamp;
+    }
+
+    // User tasks.
+    match /users/{userId}/tasks/{taskId} {
+      allow read, delete: if isOwner(userId);
+
+      allow create, update:
+        if isOwner(userId)
+        && validateTask(request.resource.data);
+    }
+
+    // Firebase Installation ID records.
+    match /users/{userId}/fcmInstallations/{installationId} {
+      allow read, delete: if isOwner(userId);
+
+      allow create, update:
+        if isOwner(userId)
+        && validateInstallation(
+          request.resource.data,
+          installationId
+        );
+    }
+
+    // Deny access to all other documents.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

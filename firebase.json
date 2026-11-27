@@ -1,0 +1,42 @@
+
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "dotrack-5e911",
+          "appId": "1:408513183220:android:78306e98084f4a0622cda1",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "dotrack-5e911",
+          "configurations": {
+            "android": "1:408513183220:android:78306e98084f4a0622cda1",
+            "ios": "1:408513183220:ios:44756e79c17ebac222cda1",
+            "macos": "1:408513183220:ios:44756e79c17ebac222cda1",
+            "web": "1:408513183220:web:02067fe1b0c4a93322cda1",
+            "windows": "1:408513183220:web:2060655d7d03025122cda1"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "database": "(default)",
+    "location": "asia-south1",
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  },
+  "emulators": {
+    "firestore": {
+      "port": 8080
+    },
+    "ui": {
+      "enabled": true,
+      "port": 4000
+    },
+    "singleProjectMode": true
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "project_info": {
+    "project_number": "408513183220",
+    "project_id": "dotrack-5e911",
+    "storage_bucket": "dotrack-5e911.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:408513183220:android:78306e98084f4a0622cda1",
+        "android_client_info": {
+          "package_name": "com.dottrack.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "408513183220-l57oe7i92p25tvg9il86kbju6d8nv3tr.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.dottrack.app",
+            "certificate_hash": "841eff5956aee97dfc587b295c59ad296777188c"
+          }
+        },
+        {
+          "client_id": "408513183220-ljivu0ubni837uf864vk3ronjj3alblp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyASEDxk7MiXu8Nlq_rdFbj171APJwNvIvA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "408513183220-ljivu0ubni837uf864vk3ronjj3alblp.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "408513183220-d3heenot6475rt3ahm9tq73nnkofl0pu.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.dotrackApp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:408513183220:android:153e5013ef0a925a22cda1",
+        "android_client_info": {
+          "package_name": "com.example.dotrack_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "408513183220-rtk5a0c1aih8jlaa360vt4nhrgbpn51j.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.dotrack_app",
+            "certificate_hash": "841eff5956aee97dfc587b295c59ad296777188c"
+          }
+        },
+        {
+          "client_id": "408513183220-ljivu0ubni837uf864vk3ronjj3alblp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyASEDxk7MiXu8Nlq_rdFbj171APJwNvIvA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "408513183220-ljivu0ubni837uf864vk3ronjj3alblp.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "408513183220-d3heenot6475rt3ahm9tq73nnkofl0pu.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.dotrackApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
