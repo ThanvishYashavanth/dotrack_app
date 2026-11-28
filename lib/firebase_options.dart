@@ -59,15 +59,13 @@ class DefaultFirebaseOptions {
   );
   static const FirebaseOptions ios = FirebaseOptions(
     apiKey: 'AIzaSyCU5Y8hNQ4FG_mEt-S0P8gCAfK1pkETNYI',
-    appId: '1:408513183220:ios:44756e79c17ebac222cda1',
+    appId: '1:408513183220:ios:41ffbba47bcab49122cda1',
     messagingSenderId: '408513183220',
     projectId: 'dotrack-5e911',
     storageBucket: 'dotrack-5e911.firebasestorage.app',
-    androidClientId:
-        '408513183220-rtk5a0c1aih8jlaa360vt4nhrgbpn51j.apps.googleusercontent.com',
-    iosClientId:
-        '408513183220-d3heenot6475rt3ahm9tq73nnkofl0pu.apps.googleusercontent.com',
-    iosBundleId: 'com.example.dotrackApp',
+    androidClientId: '408513183220-adjafjmsk7mmrlimdlspdtpklpt8quu1.apps.googleusercontent.com',
+    iosClientId: '408513183220-u7tru9hn482br3ogeld0soj4gal2b3r3.apps.googleusercontent.com',
+    iosBundleId: 'com.dottrack.app',
   );
   static const FirebaseOptions macos = FirebaseOptions(
     apiKey: 'AIzaSyCU5Y8hNQ4FG_mEt-S0P8gCAfK1pkETNYI',

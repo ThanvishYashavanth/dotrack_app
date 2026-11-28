@@ -161,3 +161,8 @@ dotrack-reminder-backend/.env.*
 npm-debug.log*
 yarn-debug.log*
 pnpm-debug.log*
+
+# Local iOS Firebase configuration
+
+# Local project backups
+*.backup
