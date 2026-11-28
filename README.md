@@ -1,11 +1,10 @@
-
-# DoTrack â€” Smart Task Management App
+# DoTrack — Smart Task Management App
 
 A modern, cross-platform task management application built with **Flutter and Firebase**, designed to help users organize their daily activities, manage deadlines, and stay productive through intelligent reminders and progress tracking.
 
 DoTrack combines a clean user experience with cloud-based data synchronization, user authentication, and notification functionality to make everyday task management simple and efficient.
 
-## âœ¨ Key Features
+## ✨ Key Features
 
 ### Authentication & User Management
 
@@ -41,7 +40,7 @@ DoTrack combines a clean user experience with cloud-based data synchronization, 
 - Light and dark theme readiness
 - Responsive layouts for supported mobile and desktop platforms
 
-## ðŸ› ï¸ Technology Stack
+## 🛠️ Technology Stack
 
 - **Framework:** Flutter
 - **Programming Language:** Dart
@@ -55,19 +54,19 @@ DoTrack combines a clean user experience with cloud-based data synchronization, 
 - **Timezone Handling:** timezone, flutter_timezone
 - **Notification Utility:** Node.js
 
-## ðŸ—ï¸ Architecture & Implementation
+## 🏗️ Architecture & Implementation
 
 DoTrack uses a structured Flutter application architecture with separate responsibilities for:
 
-- **Models** â€” task data representation
-- **Providers** â€” application state management
-- **Services** â€” authentication, task operations, and notifications
-- **Screens** â€” authentication and task management interfaces
-- **Widgets** â€” reusable UI components
+- **Models** — task data representation
+- **Providers** — application state management
+- **Services** — authentication, task operations, and notifications
+- **Screens** — authentication and task management interfaces
+- **Widgets** — reusable UI components
 
 Firebase provides authentication and cloud data services, while Provider manages application state.
 
-## ðŸ“¸ Application Screenshots
+## 📸 Application Screenshots
 
 ![DoTrack sign-in screen](assets/screenshots/01-sign-in.png)
 
@@ -77,7 +76,7 @@ Firebase provides authentication and cloud data services, while Provider manages
 
 ![DoTrack empty task dashboard](assets/screenshots/04-empty-dashboard.png)
 
-## ðŸš€ Getting Started
+## 🚀 Getting Started
 
 ### Prerequisites
 
@@ -117,7 +116,7 @@ Connect the project to your own Firebase project.
 flutter run
 ```
 
-## ðŸ“¦ Build
+## 📦 Build
 
 Build an Android APK:
 
@@ -131,7 +130,7 @@ Build an Android App Bundle:
 flutter build appbundle --release
 ```
 
-## ðŸ” Security
+## 🔐 Security
 
 - Firebase client configuration is used for application connectivity.
 - Sensitive service-account credentials and signing files should remain outside version control.
@@ -139,7 +138,7 @@ flutter build appbundle --release
 - Firestore security rules should enforce authenticated, user-specific data access.
 - Never commit private keys, passwords, access tokens, or production service-account credentials.
 
-## ðŸŽ¯ Project Objective
+## 🎯 Project Objective
 
 DoTrack was developed to explore and implement practical mobile application development concepts, including:
 
@@ -151,7 +150,7 @@ DoTrack was developed to explore and implement practical mobile application deve
 - Responsive user interface development
 - Application configuration and release builds
 
-## ðŸ‘¨â€ðŸ’» Developer
+## 👨‍💻 Developer
 
 **DoTrack** is a Flutter-based productivity application developed as a project demonstrating practical skills in mobile application development, backend integration, and application architecture.
 
